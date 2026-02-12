@@ -1,6 +1,11 @@
 <!DOCTYPE HTML>
 <html>
 	<head>
+
+		<!-- Google AdSense -->
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4762049818126239"
+			crossorigin="anonymous"></script>
+
 		<title>Kadanam5's Tweaks Pro</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
@@ -34,14 +39,10 @@
 						<article id="download">
 								<h2 class="major">Performance Pack</h2>
 								<span class="image main"><img src="images/pic01.jpg" alt="" /></span>
-								<p>Click download below. Please wait 60 seconds before access is granted.</p>
+								<p>Click download below to get instant access to the performance pack.</p>
 
-								<button onclick="startAd()" class="primary">Download Now</button>
-
-								<p id="countdown" style="margin-top:20px; font-weight: bold; color: #ffffff;"></p>
-
-								<a id="downloadBtn" href="files/tweakpack.zip" download style="display:none;">
-									<button class="primary" style="margin-top:20px; background-color: #4CAF50;">Click Here to Download</button>
+								<a href="files/tweakpack.zip" download>
+									<button class="primary">Download Now</button>
 								</a>
 							</article>
 
@@ -61,31 +62,13 @@
 		<div id="bg"></div>
 
 		<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-		<script>
-			function startAd() {
-				let timeLeft = 60;
-				let countdown = document.getElementById("countdown");
-				let downloadBtn = document.getElementById("downloadBtn");
-
-				countdown.innerHTML = "Please wait 60 seconds...";
-
-				let timer = setInterval(function() {
-					timeLeft--;
-					countdown.innerHTML = "Please wait " + timeLeft + " seconds...";
-
-					if (timeLeft <= 0) {
-						clearInterval(timer);
-						countdown.innerHTML = "Download Ready!";
-						downloadBtn.style.display = "block";
-					}
-				}, 1000);
-			}
-			</script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
 
 	</body>
 </html>
+
+</html>
+
