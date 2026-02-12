@@ -1,0 +1,91 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Kadanam5's Tweaks Pro</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<div id="wrapper">
+
+				<header id="header">
+						<div class="logo">
+							<span class="icon fa-download"></span>
+						</div>
+						<div class="content">
+							<div class="inner">
+								<h1>Kadanam5's Tweaks Pro</h1>
+								<p>Free Performance Tweaks. Boost Your PC Instantly.</p>
+							</div>
+						</div>
+						<nav>
+							<ul>
+								<li><a href="#download">Download</a></li>
+								<li><a href="#about">About</a></li>
+							</ul>
+						</nav>
+					</header>
+
+				<div id="main">
+
+						<article id="download">
+								<h2 class="major">Performance Pack</h2>
+								<span class="image main"><img src="images/pic01.jpg" alt="" /></span>
+								<p>Click download below. Please wait 60 seconds before access is granted.</p>
+
+								<button onclick="startAd()" class="primary">Download Now</button>
+
+								<p id="countdown" style="margin-top:20px; font-weight: bold; color: #ffffff;"></p>
+
+								<a id="downloadBtn" href="files/tweakpack.zip" download style="display:none;">
+									<button class="primary" style="margin-top:20px; background-color: #4CAF50;">Click Here to Download</button>
+								</a>
+							</article>
+
+						<article id="about">
+								<h2 class="major">About</h2>
+								<p>Kadanam5's Tweaks Pro provides free PC performance tweaks designed to improve speed and system optimization.</p>
+							</article>
+
+					</div>
+
+				<footer id="footer">
+						<p class="copyright">&copy; 2026 Kadanam5's Tweaks Pro. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+					</footer>
+
+			</div>
+
+		<div id="bg"></div>
+
+		<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+		<script>
+			function startAd() {
+				let timeLeft = 60;
+				let countdown = document.getElementById("countdown");
+				let downloadBtn = document.getElementById("downloadBtn");
+
+				countdown.innerHTML = "Please wait 60 seconds...";
+
+				let timer = setInterval(function() {
+					timeLeft--;
+					countdown.innerHTML = "Please wait " + timeLeft + " seconds...";
+
+					if (timeLeft <= 0) {
+						clearInterval(timer);
+						countdown.innerHTML = "Download Ready!";
+						downloadBtn.style.display = "block";
+					}
+				}, 1000);
+			}
+			</script>
+
+	</body>
+</html>
